@@ -1,0 +1,6 @@
+@layer reset, vendor, base, theme, components, utilities;
+
+@import url("./bootstrap.css") layer(vendor);
+@import url("../fonts/font-awesome/css/font-awesome.css") layer(vendor);
+@import url("./nivo-lightbox/nivo-lightbox.css") layer(vendor);
+@import url("./nivo-lightbox/default.css") layer(vendor);
